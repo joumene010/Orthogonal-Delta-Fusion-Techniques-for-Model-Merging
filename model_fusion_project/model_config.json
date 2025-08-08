@@ -1,0 +1,56 @@
+{
+    "cola": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-cola",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "sst2": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-sst2",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "mrpc": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-mrpc",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "qqp": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-qqp",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "mnli": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-mnli",
+        "num_labels": 3,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "qnli": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-qnli",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "rte": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-rte",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "wnli": {
+        "repo_id": "textattack/bert-base-uncased-WNLI",
+        "num_labels": 2,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    },
+    "stsb": {
+        "repo_id": "yoshitomo-matsubara/bert-base-uncased-stsb",
+        "num_labels": 1,
+        "model_type": "sequence_classification",
+        "checkpoint_path": null
+    }
+}

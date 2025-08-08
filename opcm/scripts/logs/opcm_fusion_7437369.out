@@ -1,0 +1,52 @@
+Starting OPCM fusion experiment
+Current directory: /home/mila/b/benj/scratch/mila_project/opcm
+Python path: /cvmfs/config.mila.quebec/etc/python.d/3.7:/home/mila/b/benj/scratch/mila_project/opcm
+✔ Loaded base model: yoshitomo-matsubara/bert-base-uncased-cola
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-sst2
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-mrpc
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-qqp
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-mnli
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-qnli
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-rte
+🔄 Merging with model: yoshitomo-matsubara/bert-base-uncased-stsb
+🔄 Merging with model: textattack/bert-base-uncased-WNLI
+
+🎉 OPCM fusion complete!
+📁 Merged model available at: checkpoints/opcm_merged/final_merged_model
+🔧 Use this model for evaluation or further training.
+OPCM fusion experiment finished!
+
+======== GPU REPORT ========
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Thu Aug  7 17:40:47 2025
+Driver Version                            : 570.133.20
+CUDA Version                              : 12.8
+
+Attached GPUs                             : 1
+GPU 00000000:A4:00.0
+    Accounting Mode                       : Enabled
+    Accounting Mode Buffer Size           : 4000
+    Accounted Processes                   : None
+
+Thu Aug  7 17:40:47 2025       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.133.20             Driver Version: 570.133.20     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Quadro RTX 8000                On  |   00000000:A4:00.0 Off |                    0 |
+| 33%   23C    P8             22W /  260W |       1MiB /  46080MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
